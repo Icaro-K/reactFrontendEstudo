@@ -1,0 +1,27 @@
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    height: 100px;
+    margin: auto;
+    width: 100%;
+}
+
+.logo-img {
+    width: 200px;
+}
+
+
+.btn-premium {
+    background-color: #00A2F7;
+    width: 156px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
